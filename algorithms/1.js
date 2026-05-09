@@ -7,7 +7,7 @@ var twoSum = function (nums, target) {
 
 
     let found = false;
-    let result = []
+    let result = [];
     nums.forEach((num, index) => {
         if (found) return;
 
@@ -21,7 +21,7 @@ var twoSum = function (nums, target) {
                 }
             });
 
-    })
+    });
 
     return result;
 
